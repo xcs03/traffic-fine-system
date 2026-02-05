@@ -1,1 +1,10 @@
-[]
+[
+  {
+    "license_plate": "ABC-123",
+    "violation_type": "speeding",
+    "violation_date": "2024-05-20",
+    "amount": 150.0,
+    "status": "unpaid",
+    "id": 1
+  }
+]

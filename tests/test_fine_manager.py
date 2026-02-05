@@ -1,4 +1,6 @@
 import pytest
+import sys
+sys.path.append("C:\\Users\\14709\\PyCharmProjects\\traffic-fine-system")  # 把你项目的根目录路径填进来
 from src.business_logic.fine_manager import FineManager
 
 @pytest.fixture
