@@ -1,0 +1,17 @@
+[
+  {
+    "type": "speeding",
+    "description": "Exceeding the speed limit",
+    "default_amount": 150.0
+  },
+  {
+    "type": "red_light",
+    "description": "Running a red light",
+    "default_amount": 200.0
+  },
+  {
+    "type": "parking",
+    "description": "Illegal parking",
+    "default_amount": 100.0
+  }
+]
